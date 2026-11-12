@@ -1,6 +1,6 @@
 
 import os
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
 from dotenv import load_dotenv
@@ -31,15 +31,12 @@ SECTORS = {
 }
 
 BENCHMARK = "SPY"
-
 SYMBOLS = list(SECTORS.keys()) + [BENCHMARK]
 
 
 def get_sector_data():
     if not API_KEY or not SECRET_KEY:
-        raise ValueError(
-            "Missing Alpaca credentials in .env"
-        )
+        raise ValueError("Missing Alpaca API credentials.")
 
     client = StockHistoricalDataClient(
         API_KEY,
@@ -50,27 +47,26 @@ def get_sector_data():
         ZoneInfo("America/New_York")
     )
 
-    # Alpaca's daily bars use the US trading date.
-    # Before 5 PM ET, exclude today's bar.
-    # After 5 PM ET, include today's completed bar.
+    # Historical research starting November 2016.
+    start = datetime(2011, 1, 1, tzinfo=timezone.utc)
+    end = datetime.now(timezone.utc)
+    # Use completed sessions only.
+    # The 17:00 cutoff is a practical approximation.
     if now_et.hour >= 17:
         last_allowed_date = now_et.date()
     else:
         last_allowed_date = (
-            now_et - timedelta(days=1)
-        ).date()
-
-    start = datetime.now(
-        timezone.utc
-    ) - timedelta(days=400)
+            now_et.date()
+            - __import__("datetime").timedelta(days=1)
+        )
 
     request = StockBarsRequest(
         symbol_or_symbols=SYMBOLS,
         timeframe=TimeFrame.Day,
         start=start,
         end=datetime.now(timezone.utc),
-        feed=DataFeed.IEX,
-        adjustment="split",
+        feed=DataFeed.SIP,
+        adjustment="all",
     )
 
     data = client.get_stock_bars(request).df
@@ -92,7 +88,7 @@ def get_sector_data():
 
 
 def main():
-    print("\n===== SECTOR MARKET DATA =====\n")
+    print("\n===== HISTORICAL SECTOR DATA =====\n")
 
     data = get_sector_data()
 
@@ -105,13 +101,8 @@ def main():
     )
 
     for symbol in SYMBOLS:
-        name = SECTORS.get(
-            symbol,
-            "S&P 500 Benchmark",
-        )
-
         if symbol not in available:
-            print(f"{symbol}: No data returned")
+            print(f"{symbol}: No data")
             continue
 
         stock = data.xs(
@@ -119,17 +110,14 @@ def main():
             level="symbol",
         )
 
-        latest = stock.iloc[-1]
-
         print(
             f"{symbol:<5} "
-            f"{name:<25} "
-            f"Bars: {len(stock):<4} "
-            f"Latest: {stock.index[-1].date()} "
-            f"Close: ${latest['close']:.2f}"
+            f"Bars: {len(stock):<5} "
+            f"First: {stock.index[0].date()} "
+            f"Latest: {stock.index[-1].date()}"
         )
 
-    print("\nSector data retrieval complete.")
+    print("\nHistorical retrieval complete.")
 
 
 if __name__ == "__main__":

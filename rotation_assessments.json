@@ -1,0 +1,1317 @@
+{
+  "generated_at": "2026-11-12T21:24:10.399521+00:00",
+  "assessment_date": "2026-11-11",
+  "cycle_context": {
+    "retrieved_at": "2026-11-12T21:24:00.981887+00:00",
+    "economic": {
+      "id": "1",
+      "cycle_type": "economic",
+      "classification": "expansion",
+      "confidence": 0.64,
+      "probabilities": null,
+      "summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+      "supporting_evidence": {
+        "details": {
+          "growth": {
+            "gdp": {
+              "score": 1.0,
+              "growth": 0.8319645545882492,
+              "previous_growth": 0.5504897899979433
+            },
+            "RSAFS": {
+              "score": 0.39999999999999997,
+              "growth": 1.6541183084139988,
+              "previous_growth": 1.8338196470751633
+            },
+            "INDPRO": {
+              "score": 0.39999999999999997,
+              "growth": 0.9611406260622957,
+              "previous_growth": 1.206484386672635
+            }
+          },
+          "monetary": {
+            "fed_funds": {
+              "score": -1,
+              "three_month_change": 0.25
+            },
+            "sentiment": {
+              "score": 0,
+              "three_month_change": -1.3999999999999986
+            },
+            "yield_curve": {
+              "score": 1,
+              "spread": 0.35
+            }
+          },
+          "inflation": {
+            "CPIAUCSL": {
+              "score": -1.0,
+              "current_yoy": 4.023310268457836,
+              "acceleration": 0.2967804200391555,
+              "three_months_ago_yoy": 3.7265298484186804
+            },
+            "PCEPILFE": {
+              "score": -0.3,
+              "current_yoy": 3.1211596029620203,
+              "acceleration": 0.07992535022880443,
+              "three_months_ago_yoy": 3.041234252733216
+            }
+          },
+          "employment": {
+            "claims": {
+              "score": 1,
+              "four_week_change_pct": -1.7654476670870167
+            },
+            "payrolls": {
+              "score": 1,
+              "three_month_change": 411.0
+            },
+            "unemployment": {
+              "score": 0,
+              "three_month_change": 0.0
+            }
+          }
+        },
+        "total_score": 0.28,
+        "category_scores": {
+          "growth": 0.6,
+          "monetary": 0.0,
+          "inflation": -0.65,
+          "employment": 0.6666666666666666
+        }
+      },
+      "assessed_at": "2026-11-10T07:07:58.767000+00:00"
+    },
+    "stock_market": {
+      "id": "3",
+      "cycle_type": "stock_market",
+      "classification": "mixed",
+      "confidence": null,
+      "probabilities": null,
+      "summary": "Broad stock market classified as mixed.",
+      "supporting_evidence": {
+        "markets": {
+          "DIA": {
+            "rsi": 52.42,
+            "close": 523.3,
+            "phase": "uncertain",
+            "regime": "bull",
+            "return_20d": 1.05,
+            "latest_date": "2026-11-09",
+            "drawdown_pct": -3.59,
+            "drawdown_status": "normal"
+          },
+          "IWM": {
+            "rsi": 53.89,
+            "close": 282.49,
+            "phase": "accumulation_candidate",
+            "regime": "bull",
+            "return_20d": 1.66,
+            "latest_date": "2026-11-09",
+            "drawdown_pct": -7.41,
+            "drawdown_status": "pullback"
+          },
+          "QQQ": {
+            "rsi": 41.02,
+            "close": 678.77,
+            "phase": "markdown",
+            "regime": "transitional",
+            "return_20d": -9.01,
+            "latest_date": "2026-11-09",
+            "drawdown_pct": -10.64,
+            "drawdown_status": "correction"
+          },
+          "SPY": {
+            "rsi": 45.78,
+            "close": 752.72,
+            "phase": "distribution_candidate",
+            "regime": "bull",
+            "return_20d": -3.25,
+            "latest_date": "2026-11-09",
+            "drawdown_pct": -3.39,
+            "drawdown_status": "normal"
+          }
+        }
+      },
+      "assessed_at": "2026-11-10T10:37:04.517000+00:00"
+    }
+  },
+  "assessments": [
+    {
+      "symbol": "XLY",
+      "sector": "Consumer Discretionary",
+      "research_priority": "favorable",
+      "research_score": 3,
+      "rotation_phase": "leading",
+      "rs_5d": -0.183,
+      "rs_20d": 9.783,
+      "rs_60d": 4.962,
+      "relative_momentum": 0.1341,
+      "return_20d": 8.511,
+      "return_60d": 4.212,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector is currently in the leading rotation phase.",
+        "Sector outperformed SPY over 20 sessions by +9.78 percentage points.",
+        "Smoothed relative momentum is positive."
+      ],
+      "conflicting_evidence": [
+        "Recent 5-session relative performance is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "leading",
+        "phase_observations": 680,
+        "phase_entry_events": 137,
+        "horizons": {
+          "10d": {
+            "samples": 673,
+            "average_return": 0.8988878450816047,
+            "positive_rate": 62.555720653789,
+            "beat_spy_rate": 50.37147102526003,
+            "average_excess": 0.08422470437990374,
+            "median_return": 1.0176531671858724
+          },
+          "20d": {
+            "samples": 664,
+            "average_return": 1.1921429744311145,
+            "positive_rate": 64.1566265060241,
+            "beat_spy_rate": 48.3433734939759,
+            "average_excess": -0.03187353557501031,
+            "median_return": 1.549005993781405
+          },
+          "30d": {
+            "samples": 664,
+            "average_return": 1.450134184514645,
+            "positive_rate": 61.295180722891565,
+            "beat_spy_rate": 46.08433734939759,
+            "average_excess": -0.3041870478017372,
+            "median_return": 1.5852739712397756
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 2.157346134516616,
+            "median_return": 0.9519691410821207,
+            "positive_rate": 60.0,
+            "beat_spy_rate": 30.0,
+            "average_excess": -0.4568210685023912
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 4.251085757799266,
+            "median_return": 3.776288955841578,
+            "positive_rate": 70.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": 0.3296057098389326
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 4.934663477631337,
+            "median_return": 4.036172657938941,
+            "positive_rate": 70.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": 0.7632250814639415
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLF",
+      "sector": "Financials",
+      "research_priority": "favorable",
+      "research_score": 3,
+      "rotation_phase": "leading",
+      "rs_5d": -0.05,
+      "rs_20d": 8.811,
+      "rs_60d": 2.467,
+      "relative_momentum": 0.021,
+      "return_20d": 7.539,
+      "return_60d": 1.718,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector is currently in the leading rotation phase.",
+        "Sector outperformed SPY over 20 sessions by +8.81 percentage points.",
+        "Smoothed relative momentum is positive."
+      ],
+      "conflicting_evidence": [
+        "Recent 5-session relative performance is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "leading",
+        "phase_observations": 675,
+        "phase_entry_events": 133,
+        "horizons": {
+          "10d": {
+            "samples": 668,
+            "average_return": 0.19697332087696592,
+            "positive_rate": 58.83233532934131,
+            "beat_spy_rate": 48.05389221556886,
+            "average_excess": -0.15286756079210903,
+            "median_return": 0.6561455756241119
+          },
+          "20d": {
+            "samples": 661,
+            "average_return": 0.7893860090362629,
+            "positive_rate": 59.152798789712556,
+            "beat_spy_rate": 47.0499243570348,
+            "average_excess": -0.4783300191691007,
+            "median_return": 1.2504465880671667
+          },
+          "30d": {
+            "samples": 661,
+            "average_return": 1.2406458019313573,
+            "positive_rate": 58.24508320726173,
+            "beat_spy_rate": 47.0499243570348,
+            "average_excess": -0.5718954169056282,
+            "median_return": 1.2862698175291731
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 4.397131095479905,
+            "median_return": 3.0984854086176683,
+            "positive_rate": 70.0,
+            "beat_spy_rate": 80.0,
+            "average_excess": 1.7829638924608973
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 6.059553155001402,
+            "median_return": 4.936889223879016,
+            "positive_rate": 90.0,
+            "beat_spy_rate": 90.0,
+            "average_excess": 2.1380731070410697
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 6.204171360902099,
+            "median_return": 5.2973472332653255,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 60.0,
+            "average_excess": 2.0327329647347048
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLRE",
+      "sector": "Real Estate",
+      "research_priority": "favorable",
+      "research_score": 3,
+      "rotation_phase": "leading",
+      "rs_5d": -0.262,
+      "rs_20d": 8.744,
+      "rs_60d": 1.495,
+      "relative_momentum": 0.137,
+      "return_20d": 7.472,
+      "return_60d": 0.746,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector is currently in the leading rotation phase.",
+        "Sector outperformed SPY over 20 sessions by +8.74 percentage points.",
+        "Smoothed relative momentum is positive."
+      ],
+      "conflicting_evidence": [
+        "Recent 5-session relative performance is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "leading",
+        "phase_observations": 623,
+        "phase_entry_events": 133,
+        "horizons": {
+          "10d": {
+            "samples": 614,
+            "average_return": 0.1782001282236764,
+            "positive_rate": 56.35179153094463,
+            "beat_spy_rate": 42.671009771986974,
+            "average_excess": -0.4632900522127201,
+            "median_return": 0.5664413093940057
+          },
+          "20d": {
+            "samples": 608,
+            "average_return": 0.17636091984914318,
+            "positive_rate": 54.60526315789473,
+            "beat_spy_rate": 38.48684210526316,
+            "average_excess": -0.8802333190052806,
+            "median_return": 0.40644139053200856
+          },
+          "30d": {
+            "samples": 608,
+            "average_return": 0.19485977188671863,
+            "positive_rate": 55.75657894736842,
+            "beat_spy_rate": 38.98026315789473,
+            "average_excess": -1.0845447226462825,
+            "median_return": 0.7738353832154377
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 2.4489502777205305,
+            "median_return": 1.7422286610083604,
+            "positive_rate": 70.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.16521692529847692
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 3.1162493598795153,
+            "median_return": 3.3658273104270275,
+            "positive_rate": 70.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.8052306880808182
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 3.5907218332007815,
+            "median_return": 2.212557219423561,
+            "positive_rate": 60.0,
+            "beat_spy_rate": 40.0,
+            "average_excess": -0.5807165629666124
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLP",
+      "sector": "Consumer Staples",
+      "research_priority": "favorable",
+      "research_score": 3,
+      "rotation_phase": "leading",
+      "rs_5d": 0.38,
+      "rs_20d": 7.535,
+      "rs_60d": 8.313,
+      "relative_momentum": 0.0135,
+      "return_20d": 6.263,
+      "return_60d": 7.563,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector is currently in the leading rotation phase.",
+        "Sector outperformed SPY over 20 sessions by +7.54 percentage points.",
+        "Recent 5-session relative performance is positive.",
+        "Smoothed relative momentum is positive."
+      ],
+      "conflicting_evidence": [
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "leading",
+        "phase_observations": 600,
+        "phase_entry_events": 132,
+        "horizons": {
+          "10d": {
+            "samples": 595,
+            "average_return": 0.26788846819020584,
+            "positive_rate": 59.15966386554622,
+            "beat_spy_rate": 40.0,
+            "average_excess": -0.29756661086495945,
+            "median_return": 0.4899872177247744
+          },
+          "20d": {
+            "samples": 587,
+            "average_return": 0.686554840908755,
+            "positive_rate": 58.94378194207837,
+            "beat_spy_rate": 39.522998296422486,
+            "average_excess": -0.7138697117417596,
+            "median_return": 0.600739371534198
+          },
+          "30d": {
+            "samples": 586,
+            "average_return": 0.9206486338066472,
+            "positive_rate": 60.068259385665534,
+            "beat_spy_rate": 39.07849829351536,
+            "average_excess": -0.9357161928923265,
+            "median_return": 1.2702561626788178
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 1.6504575320816564,
+            "median_return": 1.433259657479169,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 40.0,
+            "average_excess": -0.9637096709373514
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 2.829240754245897,
+            "median_return": 3.8925855701861023,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 40.0,
+            "average_excess": -1.0922392937144365
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 3.3155720604555015,
+            "median_return": 4.9197806136301985,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.8558663357118924
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLV",
+      "sector": "Health Care",
+      "research_priority": "neutral",
+      "research_score": 1,
+      "rotation_phase": "weakening",
+      "rs_5d": 0.539,
+      "rs_20d": 9.889,
+      "rs_60d": 12.502,
+      "relative_momentum": -0.123,
+      "return_20d": 8.617,
+      "return_60d": 11.752,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector outperformed SPY over 20 sessions by +9.89 percentage points.",
+        "Recent 5-session relative performance is positive."
+      ],
+      "conflicting_evidence": [
+        "Sector leadership is weakening.",
+        "Smoothed relative momentum is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "weakening",
+        "phase_observations": 598,
+        "phase_entry_events": 133,
+        "horizons": {
+          "10d": {
+            "samples": 594,
+            "average_return": 0.5726321876746931,
+            "positive_rate": 61.784511784511785,
+            "beat_spy_rate": 50.67340067340067,
+            "average_excess": 0.1018425516125978,
+            "median_return": 0.6939266853060011
+          },
+          "20d": {
+            "samples": 594,
+            "average_return": 1.4082757772362524,
+            "positive_rate": 63.468013468013474,
+            "beat_spy_rate": 51.68350168350169,
+            "average_excess": 0.09059730659806775,
+            "median_return": 1.6318516318516108
+          },
+          "30d": {
+            "samples": 592,
+            "average_return": 1.5626271684069557,
+            "positive_rate": 59.96621621621622,
+            "beat_spy_rate": 49.49324324324324,
+            "average_excess": -0.3983085539735163,
+            "median_return": 1.2520614859575119
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 1.991421144223846,
+            "median_return": 2.003745117027922,
+            "positive_rate": 70.0,
+            "beat_spy_rate": 40.0,
+            "average_excess": -0.6227460587951616
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 3.6624416078827506,
+            "median_return": 4.531144972321444,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 30.0,
+            "average_excess": -0.2590384400775827
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 3.4551959897801865,
+            "median_return": 4.457264083409662,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.7162424063872078
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLB",
+      "sector": "Materials",
+      "research_priority": "neutral",
+      "research_score": 1,
+      "rotation_phase": "weakening",
+      "rs_5d": -0.72,
+      "rs_20d": 8.017,
+      "rs_60d": 3.621,
+      "relative_momentum": -0.3253,
+      "return_20d": 6.745,
+      "return_60d": 2.872,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector outperformed SPY over 20 sessions by +8.02 percentage points."
+      ],
+      "conflicting_evidence": [
+        "Sector leadership is weakening.",
+        "Recent 5-session relative performance is negative.",
+        "Smoothed relative momentum is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "weakening",
+        "phase_observations": 594,
+        "phase_entry_events": 139,
+        "horizons": {
+          "10d": {
+            "samples": 589,
+            "average_return": 0.4702333912074756,
+            "positive_rate": 58.06451612903226,
+            "beat_spy_rate": 46.01018675721562,
+            "average_excess": -0.23578343194652981,
+            "median_return": 0.6226415094339632
+          },
+          "20d": {
+            "samples": 589,
+            "average_return": 0.6361021063192359,
+            "positive_rate": 56.196943972835314,
+            "beat_spy_rate": 45.840407470288625,
+            "average_excess": -0.2745532954420487,
+            "median_return": 0.8020050125313372
+          },
+          "30d": {
+            "samples": 589,
+            "average_return": 1.3097940088904334,
+            "positive_rate": 56.536502546689306,
+            "beat_spy_rate": 44.48217317487266,
+            "average_excess": -0.17313212811425138,
+            "median_return": 1.0237589337454
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 3.005124955770438,
+            "median_return": 3.3030106040857543,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 60.0,
+            "average_excess": 0.39095775275142974
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 4.394890956857123,
+            "median_return": 2.760067366475194,
+            "positive_rate": 90.0,
+            "beat_spy_rate": 60.0,
+            "average_excess": 0.4734109088967896
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 3.9626263167727642,
+            "median_return": 4.3001008720181755,
+            "positive_rate": 70.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.20881207939463026
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLU",
+      "sector": "Utilities",
+      "research_priority": "neutral",
+      "research_score": 1,
+      "rotation_phase": "weakening",
+      "rs_5d": 1.394,
+      "rs_20d": 6.306,
+      "rs_60d": 1.024,
+      "relative_momentum": -0.0324,
+      "return_20d": 5.034,
+      "return_60d": 0.275,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector outperformed SPY over 20 sessions by +6.31 percentage points.",
+        "Recent 5-session relative performance is positive."
+      ],
+      "conflicting_evidence": [
+        "Sector leadership is weakening.",
+        "Smoothed relative momentum is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "weakening",
+        "phase_observations": 581,
+        "phase_entry_events": 137,
+        "horizons": {
+          "10d": {
+            "samples": 576,
+            "average_return": -0.06978050391066819,
+            "positive_rate": 53.125,
+            "beat_spy_rate": 44.61805555555556,
+            "average_excess": -0.35309421970279004,
+            "median_return": 0.15963780889215462
+          },
+          "20d": {
+            "samples": 575,
+            "average_return": 0.14288611578364174,
+            "positive_rate": 54.434782608695656,
+            "beat_spy_rate": 45.73913043478261,
+            "average_excess": -0.6646392545792071,
+            "median_return": 0.5818566516794466
+          },
+          "30d": {
+            "samples": 575,
+            "average_return": 0.08300065166496888,
+            "positive_rate": 53.21739130434783,
+            "beat_spy_rate": 39.65217391304348,
+            "average_excess": -1.6112361546829534,
+            "median_return": 0.45205037132709514
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 0.930452657936154,
+            "median_return": 1.2691873684429256,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 30.0,
+            "average_excess": -1.6837145450828537
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 1.1454307349134776,
+            "median_return": 1.2696109252144483,
+            "positive_rate": 50.0,
+            "beat_spy_rate": 30.0,
+            "average_excess": -2.7760493130468555
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 1.663040524591688,
+            "median_return": 0.5421216059051992,
+            "positive_rate": 60.0,
+            "beat_spy_rate": 30.0,
+            "average_excess": -2.5083978715757063
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLI",
+      "sector": "Industrials",
+      "research_priority": "neutral",
+      "research_score": 1,
+      "rotation_phase": "weakening",
+      "rs_5d": 1.804,
+      "rs_20d": 3.625,
+      "rs_60d": -5.865,
+      "relative_momentum": -0.1214,
+      "return_20d": 2.353,
+      "return_60d": -6.615,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector outperformed SPY over 20 sessions by +3.62 percentage points.",
+        "Recent 5-session relative performance is positive."
+      ],
+      "conflicting_evidence": [
+        "Sector leadership is weakening.",
+        "Smoothed relative momentum is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "weakening",
+        "phase_observations": 603,
+        "phase_entry_events": 131,
+        "horizons": {
+          "10d": {
+            "samples": 601,
+            "average_return": 0.27014594186787,
+            "positive_rate": 54.57570715474209,
+            "beat_spy_rate": 40.59900166389351,
+            "average_excess": -0.2896358927876448,
+            "median_return": 0.3437902879243726
+          },
+          "20d": {
+            "samples": 601,
+            "average_return": 0.5923866721220546,
+            "positive_rate": 56.40599001663894,
+            "beat_spy_rate": 41.26455906821963,
+            "average_excess": -0.34519670689826304,
+            "median_return": 0.7371849819989729
+          },
+          "30d": {
+            "samples": 601,
+            "average_return": 1.37597341679537,
+            "positive_rate": 61.89683860232945,
+            "beat_spy_rate": 44.92512479201331,
+            "average_excess": -0.18955880158642757,
+            "median_return": 1.2701884253028206
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 3.883764472592077,
+            "median_return": 3.2047777335689087,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 80.0,
+            "average_excess": 1.2695972695730695
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 4.7717192578547145,
+            "median_return": 5.44117496783435,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 70.0,
+            "average_excess": 0.8502392098943808
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 4.783767374629864,
+            "median_return": 3.37651241040674,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 60.0,
+            "average_excess": 0.6123289784624705
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLC",
+      "sector": "Communication Services",
+      "research_priority": "neutral",
+      "research_score": 0,
+      "rotation_phase": "improving",
+      "rs_5d": 4.381,
+      "rs_20d": -0.731,
+      "rs_60d": -0.631,
+      "relative_momentum": 1.3714,
+      "return_20d": -2.003,
+      "return_60d": -1.38,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Sector relative momentum is improving.",
+        "Recent 5-session relative performance is positive.",
+        "Smoothed relative momentum is positive."
+      ],
+      "conflicting_evidence": [
+        "Sector underperformed SPY over 20 sessions by 0.73 percentage points.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "improving",
+        "phase_observations": 538,
+        "phase_entry_events": 120,
+        "horizons": {
+          "10d": {
+            "samples": 534,
+            "average_return": 0.1529522699627746,
+            "positive_rate": 56.74157303370787,
+            "beat_spy_rate": 49.250936329588015,
+            "average_excess": -0.26539227644928254,
+            "median_return": 0.6609596712224608
+          },
+          "20d": {
+            "samples": 529,
+            "average_return": -0.014204097969258348,
+            "positive_rate": 57.84499054820416,
+            "beat_spy_rate": 49.14933837429111,
+            "average_excess": -0.3845586408087623,
+            "median_return": 1.1976047904191711
+          },
+          "30d": {
+            "samples": 527,
+            "average_return": 0.5639352659079392,
+            "positive_rate": 58.44402277039848,
+            "beat_spy_rate": 48.007590132827325,
+            "average_excess": -0.4065023018560735,
+            "median_return": 1.0859211278338776
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 8,
+            "average_return": 2.802083136917667,
+            "median_return": 2.5103995517669175,
+            "positive_rate": 75.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.09016853266881747
+          },
+          "20d": {
+            "samples": 8,
+            "average_return": 3.526401601721213,
+            "median_return": 4.203901993579229,
+            "positive_rate": 75.0,
+            "beat_spy_rate": 62.5,
+            "average_excess": -0.4624537228117675
+          },
+          "30d": {
+            "samples": 8,
+            "average_return": 3.747349938165763,
+            "median_return": 4.284897041965541,
+            "positive_rate": 75.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.18875717418488103
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLE",
+      "sector": "Energy",
+      "research_priority": "unfavorable",
+      "research_score": -3,
+      "rotation_phase": "lagging",
+      "rs_5d": 0.677,
+      "rs_20d": -5.027,
+      "rs_60d": 0.86,
+      "relative_momentum": -1.014,
+      "return_20d": -6.299,
+      "return_60d": 0.111,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [
+        "Recent 5-session relative performance is positive."
+      ],
+      "conflicting_evidence": [
+        "Sector is currently lagging the benchmark.",
+        "Sector underperformed SPY over 20 sessions by 5.03 percentage points.",
+        "Smoothed relative momentum is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "lagging",
+        "phase_observations": 793,
+        "phase_entry_events": 135,
+        "horizons": {
+          "10d": {
+            "samples": 789,
+            "average_return": 0.4623150304816441,
+            "positive_rate": 58.808618504436,
+            "beat_spy_rate": 44.48669201520912,
+            "average_excess": -0.2957569337754767,
+            "median_return": 0.8687700045724611
+          },
+          "20d": {
+            "samples": 789,
+            "average_return": 1.1074909617544197,
+            "positive_rate": 54.752851711026615,
+            "beat_spy_rate": 45.50063371356147,
+            "average_excess": -0.29769536466659613,
+            "median_return": 0.9290138161029082
+          },
+          "30d": {
+            "samples": 788,
+            "average_return": 1.81719905153049,
+            "positive_rate": 61.29441624365482,
+            "beat_spy_rate": 44.16243654822335,
+            "average_excess": -0.4455528500274996,
+            "median_return": 2.226245678727823
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 3.623870191074508,
+            "median_return": 1.9170522580565286,
+            "positive_rate": 60.0,
+            "beat_spy_rate": 40.0,
+            "average_excess": 1.0097029880554997
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 3.3134746615704733,
+            "median_return": 0.4683990198080412,
+            "positive_rate": 60.0,
+            "beat_spy_rate": 40.0,
+            "average_excess": -0.6080053863898593
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 2.8823174744771274,
+            "median_return": -0.43398119379613465,
+            "positive_rate": 40.0,
+            "beat_spy_rate": 30.0,
+            "average_excess": -1.2891209216902666
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    },
+    {
+      "symbol": "XLK",
+      "sector": "Information Technology",
+      "research_priority": "unfavorable",
+      "research_score": -3,
+      "rotation_phase": "lagging",
+      "rs_5d": -0.3,
+      "rs_20d": -7.167,
+      "rs_60d": -5.205,
+      "relative_momentum": -0.3173,
+      "return_20d": -8.439,
+      "return_60d": -5.955,
+      "cycle_context": {
+        "economic_cycle": "expansion",
+        "economic_confidence": 0.64,
+        "economic_summary": "Economic cycle classified as expansion. Growth score: 0.6. Employment score: 0.6666666666666666. Inflation score: -0.65. Monetary score: 0.0.",
+        "economic_assessed_at": "2026-11-10T07:07:58.767000+00:00",
+        "stock_market_cycle": "mixed",
+        "market_confidence": null,
+        "market_summary": "Broad stock market classified as mixed.",
+        "market_assessed_at": "2026-11-10T10:37:04.517000+00:00"
+      },
+      "supporting_evidence": [],
+      "conflicting_evidence": [
+        "Sector is currently lagging the benchmark.",
+        "Sector underperformed SPY over 20 sessions by 7.17 percentage points.",
+        "Recent 5-session relative performance is negative.",
+        "Smoothed relative momentum is negative.",
+        "Broad stock market conditions are mixed."
+      ],
+      "historical_evidence": {
+        "status": "available",
+        "phase": "lagging",
+        "phase_observations": 583,
+        "phase_entry_events": 127,
+        "horizons": {
+          "10d": {
+            "samples": 577,
+            "average_return": 1.116035402308973,
+            "positive_rate": 62.911611785095324,
+            "beat_spy_rate": 61.005199306759096,
+            "average_excess": 0.3623513423388002,
+            "median_return": 1.4732204323282483
+          },
+          "20d": {
+            "samples": 569,
+            "average_return": 2.123218820935884,
+            "positive_rate": 70.65026362038664,
+            "beat_spy_rate": 62.741652021089635,
+            "average_excess": 0.8324958281409955,
+            "median_return": 2.823179791976216
+          },
+          "30d": {
+            "samples": 569,
+            "average_return": 3.1060798633379956,
+            "positive_rate": 67.13532513181019,
+            "beat_spy_rate": 64.32337434094903,
+            "average_excess": 1.2745619079373374,
+            "median_return": 3.623078094078247
+          }
+        },
+        "method": "historical_daily_observations",
+        "limitations": [
+          "Forward return windows overlap.",
+          "Historical observations are not independent.",
+          "Results are descriptive, not predictive probabilities."
+        ]
+      },
+      "seasonality_evidence": {
+        "status": "available",
+        "calendar_month": 11,
+        "horizons": {
+          "10d": {
+            "samples": 10,
+            "average_return": 2.387959791910219,
+            "median_return": 2.598327566555525,
+            "positive_rate": 60.0,
+            "beat_spy_rate": 60.0,
+            "average_excess": -0.2262074111087887
+          },
+          "20d": {
+            "samples": 10,
+            "average_return": 3.832348871035599,
+            "median_return": 3.63046228996472,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 50.0,
+            "average_excess": -0.08913117692473391
+          },
+          "30d": {
+            "samples": 10,
+            "average_return": 4.405367728649947,
+            "median_return": 5.448488442346,
+            "positive_rate": 80.0,
+            "beat_spy_rate": 60.0,
+            "average_excess": 0.23392933248255324
+          }
+        },
+        "method": "first_trading_day_of_month",
+        "limitations": [
+          "Historical samples start on the first trading day.",
+          "Midmonth assessments are not directly comparable.",
+          "Small samples and multiple comparisons limit reliability."
+        ]
+      },
+      "assessment_status": "evidence_integrated"
+    }
+  ]
+}

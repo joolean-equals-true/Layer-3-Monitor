@@ -1,46 +1,100 @@
 
-from analysis.relative_strength import rank_sectors
+import pandas as pd
+
+from data.sector_data import (
+    SECTORS,
+    BENCHMARK,
+)
+
+from analysis.indicators import (
+    load_sector_indicators,
+)
 
 
-def classify_rotation(rs_20d, rs_5d):
-    # Compare recent daily relative performance
-    # with the 20-session average.
-    recent_rate = rs_5d / 5
-    longer_rate = rs_20d / 20
+def classify_rotation(rs20, momentum):
+    if rs20 >= 0 and momentum >= 0:
+        return "leading"
 
-    momentum = recent_rate - longer_rate
+    if rs20 >= 0:
+        return "weakening"
 
-    if rs_20d >= 0 and momentum >= 0:
-        phase = "leading"
+    if momentum >= 0:
+        return "improving"
 
-    elif rs_20d >= 0 and momentum < 0:
-        phase = "weakening"
-
-    elif rs_20d < 0 and momentum >= 0:
-        phase = "improving"
-
-    else:
-        phase = "lagging"
-
-    return phase, round(momentum, 4)
+    return "lagging"
 
 
 def classify_sectors():
-    sectors = rank_sectors()
+    markets = load_sector_indicators()
+
+    benchmark = markets[BENCHMARK]["close"]
 
     results = []
 
-    for sector in sectors:
-        phase, momentum = classify_rotation(
-            sector["rs_20d"],
-            sector["rs_5d"],
+    for symbol, name in SECTORS.items():
+        if symbol not in markets:
+            continue
+
+        sector = markets[symbol]["close"]
+
+        aligned = pd.concat(
+            [
+                sector.rename("sector"),
+                benchmark.rename("spy"),
+            ],
+            axis=1,
+            join="inner",
+        ).dropna().sort_index()
+
+        if len(aligned) < 25:
+            continue
+
+        for period in (5, 20):
+            aligned[f"rs_{period}d"] = (
+                aligned["sector"].pct_change(period)
+                - aligned["spy"].pct_change(period)
+            ) * 100
+
+        aligned["relative_momentum"] = (
+            aligned["rs_5d"] / 5
+            - aligned["rs_20d"] / 20
+        )
+
+        aligned["smoothed_momentum"] = (
+            aligned["relative_momentum"]
+            .rolling(5, min_periods=5)
+            .mean()
+        )
+
+        latest = aligned.iloc[-1]
+
+        if pd.isna(latest["smoothed_momentum"]):
+            continue
+
+        phase = classify_rotation(
+            latest["rs_20d"],
+            latest["smoothed_momentum"],
         )
 
         results.append({
-            **sector,
+            "symbol": symbol,
+            "sector": name,
+            "rs_5d": round(
+                float(latest["rs_5d"]), 3
+            ),
+            "rs_20d": round(
+                float(latest["rs_20d"]), 3
+            ),
+            "relative_momentum": round(
+                float(latest["smoothed_momentum"]), 4
+            ),
             "rotation_phase": phase,
-            "relative_momentum": momentum,
         })
+
+    results.sort(
+        key=lambda item: item["rs_20d"],
+        reverse=True,
+    )
 
     return results
 
@@ -60,16 +114,14 @@ def main():
 
     print("-" * 52)
 
-    for sector in results:
+    for item in results:
         print(
-            f"{sector['symbol']:<6}"
-            f"{sector['rs_20d']:>+9.2f}%"
-            f"{sector['rs_5d']:>+9.2f}%"
-            f"{sector['relative_momentum']:>+12.4f}"
-            f"{sector['rotation_phase']:>14}"
+            f"{item['symbol']:<6}"
+            f"{item['rs_20d']:>+9.2f}%"
+            f"{item['rs_5d']:>+9.2f}%"
+            f"{item['relative_momentum']:>+12.4f}"
+            f"{item['rotation_phase']:>14}"
         )
-
-    print("\nRotation classification complete.")
 
 
 if __name__ == "__main__":
