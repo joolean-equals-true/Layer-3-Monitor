@@ -1,6 +1,6 @@
 
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from dotenv import load_dotenv
@@ -47,7 +47,8 @@ def get_sector_data():
         ZoneInfo("America/New_York")
     )
 
-    # Historical research starting November 2016.
+    # Request everything from 2011. Alpaca's SIP history starts in
+    # late 2016, so the first bars returned are from then.
     start = datetime(2011, 1, 1, tzinfo=timezone.utc)
     end = datetime.now(timezone.utc)
     # Use completed sessions only.
@@ -55,16 +56,22 @@ def get_sector_data():
     if now_et.hour >= 17:
         last_allowed_date = now_et.date()
     else:
-        last_allowed_date = (
-            now_et.date()
-            - __import__("datetime").timedelta(days=1)
-        )
+        last_allowed_date = now_et.date() - timedelta(days=1)
+
+        # Make an early manual run obvious: before 17:00 ET on a
+        # weekday, today's session is not used yet.
+        if now_et.weekday() < 5:
+            print(
+                "Note: it is before 17:00 New York time, so today's "
+                "session is not final yet. Using sessions through "
+                f"{last_allowed_date}."
+            )
 
     request = StockBarsRequest(
         symbol_or_symbols=SYMBOLS,
         timeframe=TimeFrame.Day,
         start=start,
-        end=datetime.now(timezone.utc),
+        end=end,
         feed=DataFeed.SIP,
         adjustment="all",
     )

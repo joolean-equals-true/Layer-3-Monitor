@@ -1,7 +1,7 @@
 
 import asyncio
 import json
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 from analysis.relative_strength import rank_sectors
 from analysis.sector_classifier import classify_sectors
@@ -233,7 +233,6 @@ async def main():
 
     try:
         result = await build_rotation_assessments()
-        from datetime import date #dog what
 
         saved = await save_sector_assessments(
             result["assessments"],
@@ -301,9 +300,15 @@ async def main():
                 print(f"  - {evidence}")
 
         print(
-            "\nNote: Priorities are preliminary. "
-            "Historical and seasonal evidence "
-            "has not yet been integrated."
+            f"\nAssessment date: {result['assessment_date']} "
+            "(last completed session)."
+        )
+
+        print(
+            "Note: Scores are transparent research heuristics "
+            "(rotation phase + 20-day relative strength). "
+            "Historical and seasonal evidence is attached to each "
+            "sector as descriptive context, not as a forecast."
         )
 
         # Temporary local output for inspection.

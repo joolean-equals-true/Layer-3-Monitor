@@ -1,4 +1,6 @@
 
+from functools import lru_cache
+
 import pandas as pd
 
 from data.sector_data import (
@@ -115,7 +117,14 @@ def calculate_indicators(df):
     return df
 
 
+@lru_cache(maxsize=1)
 def load_sector_indicators():
+    """Download bars and compute indicators once per run.
+
+    rank_sectors(), classify_sectors() and build_rotation_assessments()
+    all call this; the cache makes it one Alpaca download instead of
+    three. Callers only read the returned DataFrames.
+    """
     market_data = get_sector_data()
 
     if market_data.empty:
